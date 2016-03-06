@@ -1,1 +1,1 @@
-Welcome to the ripple wiki!
+The ripple wiki is a place where the documentation that can't stay in the files stay. So it's just a place where to dump in-depth documentation files about a certain feature of ripple.
