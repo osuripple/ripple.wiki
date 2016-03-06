@@ -1,8 +1,8 @@
-# Python server config file
+## Python server config file
 
 pep.py needs a config file (config.ini) inside its folder. If you don't have a config file, you can simply run the server and a default config.ini will be generated. Here you can find all the options that are inside the config file and their explaination.
 
-## [db] section
+### [db] section
 This section contains MySQL parameters.  
 - `host` - Host name
 - `username` - MySQL username
@@ -11,7 +11,7 @@ This section contains MySQL parameters.
 
 ***
 
-## [server] section
+### [server] section
 This section contains some server settings
 - `server` - Server framework (`flask` or `tornado`). We recommend `flask` for development servers and `tornado` for production servers
 - `host` - Server host. Set to `0.0.0.0` to listen to all IPs. Works only if `server` is `flask`
@@ -20,7 +20,7 @@ This section contains some server settings
 
 ***
 
-## [flask] section
+### [flask] section
 This section contains some flask settings. If you are using tornado as sever, ignore this section
 - `threaded` - If `1` or `True`, run the server in threaded mode
 - `debug` - If `1` or `True`, run flask in debug mode
@@ -28,7 +28,7 @@ This section contains some flask settings. If you are using tornado as sever, ig
 
 ***
 
-## Default config file
+### Default config file
 ```
 [db]
 host = localhost
