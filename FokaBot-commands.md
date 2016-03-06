@@ -1,5 +1,10 @@
 ## FokaBot commands
 
+### General commands
+- `!roll` - Returns a random number from 0 to 100  
+- `!roll num` - Returns a random number from 0 to num  
+- `!help` - Display help message  
+
 ### Faq commands
 - `!faq rules`  
 - `!faq swearing`  
@@ -8,17 +13,9 @@
 
 
 ### Admin commands
-- `!silence <username> <count> <unit (s/m/h/d)> <reason>`  
-Silences a user  
-Ex: `!silence meme 30 m Inappropriate behavior in #osu`  
-This will silence "meme" for 30 minutes and kick him from the server. **Remeber the space between the number (30) and the unit (in this case, m)**  
-Max silence time is 7 days  
-
-- `!kick <username>`  
-Kicks an user from the server  
-
-- `!moderated on`  
-Puts the current channel in moderated mode  
-
-- `!moderated off`  
-Turns off the moderated mode in the current channel  
+- `!system restart` - Restart the server. Everyone will be disconnected and reconnected automatically  
+- `!system status` - Show server status  
+- `!system reload` - Reload bancho settings (the one that are editable from RAP)  
+- `!moderated on/off` - Turn on/off moderated mode for the current channel  
+- <s>- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Silences a user  
+- <s>- `!kick <username>` - Kicks an user from the server</s>
