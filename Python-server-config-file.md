@@ -28,6 +28,12 @@ This section contains some flask settings. If you are using tornado as sever, ig
 
 ***
 
+### [ci] section
+This section contains settings related to the new bancho ci system. Ignore this if you don't know what ci is.
+- `key` - supersecretTM ci key
+
+***
+
 ### Default config file
 ```
 [db]
@@ -63,4 +69,7 @@ outputpackets = 0
 threaded = 1
 debug = 0
 logger = 0
+
+[ci]
+key=changeme
 ```
