@@ -53,23 +53,6 @@ threaded = 1
 debug = 0
 logger = 0
 
-[db]
-host = localhost
-username = root
-password = 
-database = ripple
-
-[server]
-server = tornado
-host = 0.0.0.0
-port = 5001
-outputpackets = 0
-
-[flask]
-threaded = 1
-debug = 0
-logger = 0
-
 [ci]
 key=changeme
 ```
