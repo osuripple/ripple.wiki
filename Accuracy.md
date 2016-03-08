@@ -1,0 +1,3 @@
+On ripple, accuracy is handled in quite a peculiar way. [This](https://github.com/osuripple/ripple/blob/0349c648c37c0432260b621a19ad3edd6af6d699/osu.ppy.sh/inc/functions.php#L1286) is the code of the accuracy system, and the way we do it is quite like the way osu! handles pp weighting. Basically, your scores with the most accuracy will be the most valuable, and the second best will be worth 95%, the third 91%, etc.
+
+This should make SS farmers happy, as they can get 100% accuracy on their profile quite easily, and still showcase how high you can get with your accuracy.
