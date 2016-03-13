@@ -16,6 +16,11 @@
 - `!system restart` - Restart the server. Everyone will be disconnected and reconnected automatically  
 - `!system status` - Show server status  
 - `!system reload` - Reload bancho settings (the one that are editable from RAP)  
+- `!system maintenance on/off` - Turn on/off bancho maintenance mode  
 - `!moderated on/off` - Turn on/off moderated mode for the current channel  
-- <s>- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Silences a user  
-- <s>- `!kick <username>` - Kicks an user from the server</s>
+- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Silence a user  
+- `!removesilence <target>` - Remove target's silence   
+- `!kick <username>` - Kick an user from the server  
+- `!fokabot reconnect` - Reconnect Fokabot if he's not on online users list anymore  
+- `!scareall <message>` - Send a scary message to every user connected to the server  
+- `!scare <target> <message>` - Send a scary message to a specific user  
