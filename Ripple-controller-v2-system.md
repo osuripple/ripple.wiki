@@ -15,6 +15,8 @@ As of 10/02/2016, ripple is migrating to a new controller system (and also view 
 * `const Title`: the title of the page 
 * `public function P()`: Prints the data for the end user if it's accessing the page directly. The data for making out the page is usually retrieved via `PrintGetData()`, so this function is most of the time just a wrapper.
 * `public function PrintGetData()`: Retrieves the data necessary to make the page, usually it's an array of elements. Please note that whatever is returned by this function is likely to be used in the future for the API.
+* `public $mh_GET`: An array of elements that MUST be in `$_GET` at all times. This value is optional.
+* `public $mh_GET_missing`: Custom error response when an element from `$mh_GET` is missing. You can use `{mh_GET_missing}` in the string if you need to get the name of the missing parameter
 
 ### If the page has success/error messages
 
@@ -23,7 +25,7 @@ As of 10/02/2016, ripple is migrating to a new controller system (and also view 
 
 ### If the page supports POST requests
 
-* `public function Do()`: Prints the data for the end user if it's accessing the page directly. The data for making out the page is usually retrieved via `DoGetData()`, so this function is most of the time just a wrapper.
+* `public function D()`: Prints the data for the end user if it's accessing the page directly. The data for making out the page is usually retrieved via `DoGetData()`, so this function is most of the time just a wrapper.
 * `public function DoGetData()`: Retrieves the data necessary to make the page, usually it's an array of elements. Please note that whatever is returned by this function is likely to be used in the future for the API.
 * `public $mh_POST`: An array of elements that MUST be in `$_POST` at all times. This value is optional.
 * `public $mh_POST_missing`: Custom error response when an element from `$mh_POST` is missing. You can use `{mh_POST_missing}` in the string if you need to get the name of the missing parameter
