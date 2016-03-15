@@ -13,7 +13,7 @@ As of 10/02/2016, ripple is migrating to a new controller system (and also view 
 ### If the page supports GET requests
 
 * `const Title`: the title of the page 
-* `public function Print()`: Prints the data for the end user if it's accessing the page directly. The data for making out the page is usually retrieved via `PrintGetData()`, so this function is most of the time just a wrapper.
+* `public function P()`: Prints the data for the end user if it's accessing the page directly. The data for making out the page is usually retrieved via `PrintGetData()`, so this function is most of the time just a wrapper.
 * `public function PrintGetData()`: Retrieves the data necessary to make the page, usually it's an array of elements. Please note that whatever is returned by this function is likely to be used in the future for the API.
 
 ### If the page has success/error messages
