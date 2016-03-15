@@ -3,7 +3,7 @@ As of 10/02/2016, ripple is migrating to a new controller system (and also view 
 ### General
 
 * `const URL`: The request URL for the handler. For instance, if I have set `URL` to `login`, then all requests to `/login` will be forwarded to that.
-* `const CheckLoggedIn`: bool. Set to true to enable login checking before doing anything. (optional)
+* `const CheckLoggedIn`: bool. Set to true to enable login checking before doing anything. Set to false if the user must NOT be logged in. Do not set if whatever is fine. (optional)
 * `const CheckAdmin`: bool. Set to true to check if the user is an admin before doing anything. If not admin, redirects user to `/forbidden_admin`. (optional)
 
 ### If the page was on ripple before the new system
