@@ -55,6 +55,16 @@ Using `crontab -e`, add a cronjob that runs the following command every 12/24 ho
 ```
 cd /path/to/ripple/backup-system && sh backup.sh
 ```
+If you are using AWS/Backblaze upload feature, make sure to set your cron path to the right value. Run  
+```
+echo $PATH
+```
+and add this line on top of your crontab
+```
+PATH=path_returned_by_prevoius_command
+...
+...
+```
 
 ***
 
