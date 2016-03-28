@@ -9,7 +9,8 @@ The backup system uses `config.ini` (that must be inside the `ci-system` folder)
 ### [general] section
 This section contains general settings
 - `backup_database` - true/false. If true, the system will dump the database.
-- `backup_replays` - true/false. If true, the system will backup replays too.
+- `backup_replays` - true/false. If true, the system will backup also replays.
+- `backup_avatars` - true/false. If true, the system will backup also avatars.
 
 ***
 
@@ -25,6 +26,8 @@ This section contains MySQL parameters.
 This section contains backblaze parameters.
 - `backblaze_enable` - true/false. If true, the system will upload backups to backblaze
 - `backblaze_bucket_name` - Your backblaze bucket name
+- `backblaze_account_id` - Your backblaze account ID
+- `backblaze_application_key` - Your backblaze application key
 
 ***
 
@@ -73,12 +76,7 @@ If you want to upload your backup archives to backblaze, you must install B2's C
 ```
 $ sudo pip install b2
 ```  
-More info about B2's CLI Tool [here](https://www.backblaze.com/b2/docs/quick_command_line.html).  
-Once you've done that, you must authorize your B2 CLI Tool by running this command **on the user that will execute the cronjob**:  
-```
-$ b2 authorize_account
-```  
-And enter your account ID and Application key. You can find your account ID and application Key on your backblaze profile.  
+*More info about B2's CLI Tool [here](https://www.backblaze.com/b2/docs/quick_command_line.html).*  
 Then, make sure you have configured the `[backblaze]` section of your `config.ini` and you are ready to go!
 
 ***
