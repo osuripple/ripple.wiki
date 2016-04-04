@@ -4,7 +4,7 @@ Ripple has a built-in backup system. You can use it to backup your database and 
 ***
 
 ### Configuration
-The backup system uses `config.ini` (that must be inside the `ci-system` folder) as config file. To tell the  backup-system what to do, you have to copy `config.sample.ini` as `config.ini` and edit it with a text editor.
+The backup system uses `config.ini` (that must be inside the `backup-system` folder) as config file. To tell the  backup-system what to do, you have to copy `config.sample.ini` as `config.ini` and edit it with a text editor.
 
 ### [general] section
 This section contains general settings
