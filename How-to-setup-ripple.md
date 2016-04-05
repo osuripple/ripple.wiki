@@ -92,6 +92,9 @@ server {
     }
 }
 ```
+
+[This is the whole configuration one of our developers uses in their dev instance of ripple.](https://gist.github.com/thehowl/73cae5c3fb75d3557d3d724ddaa15d28)
+
 *You must have an HTTPS certificate in order to use ripple with stable/beta/cuttine edge. If you don't want to generate one or you want to play only on fallback, you can remove `listen 443 ssl` and every other `ssl` option*
 
 
