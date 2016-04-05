@@ -104,26 +104,43 @@ server {
 - Open `config.php` with a text editor and configure your MySQL settings
 - Now we need to import and update the database.
 Run this magic command  
-`$ php path/to/ripple/ci-system/migrate.php`  
+```
+$ php path/to/ripple/ci-system/migrate.php
+```  
 and you are good to go
 
 
 ### Avatar server configuration
 - The avatar server is very easy to set up, you only need to install flask with this command   
-`pip install flask`
+```
+$ pip install flask
+```
 - You can run the avatar server with  
-```$ python3 path/to/ripple/a.ppy.sh```
+```
+$ python3 path/to/ripple/a.ppy.sh
+```
 
 ### Bancho configuration
-- Bancho needs flask, tornado, pymysql and psutils to run. Let's install them  
-`$ pip install flask tornado pymysql psutil`
+- Bancho needs flask, tornado, pymysql, psutil and bcrypt to run. Let's install them  
+```
+$ pip install flask 
+$ pip install tornado
+$ pip install pymysql
+$ pip install psutil
+$ pip install bcrypt
+```
 - To run the server, you can simply to
-`$ python3 /path/to/ripple/c.ppy.sh/pep.py`
+```
+$ python3 /path/to/ripple/c.ppy.sh/pep.py
+```
 - If this is the first time you run the server, pep.py will create a `config.ini` file inside its folder. You have to configure it according to **[this page](https://github.com/osuripple/ripple/wiki/Python-server-config-file)**
 
-### Cronjob configuration (optional)
+### Cronjob configuration
 - Set up a cronjob that runs this command every half an hour:  
-`$ php /path/to/ripple/osu.ppy.sh/cron.php`
+```
+php /path/to/ripple/osu.ppy.sh/cron.php
+```
+*(use crontab -e to edit your crontab)*
 
 
 ### And now?
