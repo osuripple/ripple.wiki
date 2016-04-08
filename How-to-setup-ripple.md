@@ -8,7 +8,8 @@ This is a basic guide on how to set up your own ripple instance.
 - nginx (or Apache)
 - MySQL
 - Python 3  
-*We have tested ripple with PHP 5.6.4, nginx 1.9.11, MySQL 5.6.18 and Python 3.5.1*
+- flask, tornado, pymysql and psutils
+*We have tested ripple on Ubuntu Server 15.10 with PHP 5.6.4, nginx 1.9.11, MySQL 5.6.18 and Python 3.5.1*
 
 ***
 
