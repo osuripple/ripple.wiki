@@ -18,6 +18,7 @@ This section contains some server settings
 - `host` - Server host. Set to `0.0.0.0` to listen to all IPs. Works only if `server` is `flask`
 - `port` - Server port
 - `outputpackets` - If `1` or `True`, all incoming packets will be shown on console
+- `outputrequesttime` - If `1` or `True`, request time will be shown on console
 - `timeouttime` - Time to pass between packets before users can be marked as offline
 - `timeoutlooptime` - Time between users timeout checks
 
