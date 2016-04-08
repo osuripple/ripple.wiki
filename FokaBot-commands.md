@@ -3,6 +3,7 @@
 ### General commands
 - `!roll` - Returns a random number from 0 to 100  
 - `!roll num` - Returns a random number from 0 to num  
+- `!ask question` - Returns a random answer to "question" (yes/no/maybe)
 - `!help` - Display help message  
 
 ### Faq commands
@@ -22,5 +23,5 @@
 - `!removesilence <target>` - Remove target's silence   
 - `!kick <username>` - Kick an user from the server  
 - `!fokabot reconnect` - Reconnect Fokabot if he's not on online users list anymore  
-- `!scareall <message>` - Send a scary message to every user connected to the server  
-- `!scare <target> <message>` - Send a scary message to a specific user  
+<s>- `!scareall <message>` - Send a scary message to every user connected to the server  
+- `!scare <target> <message>` - Send a scary message to a specific user  </s>
