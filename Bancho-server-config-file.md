@@ -19,6 +19,7 @@ This section contains some server settings
 - `port` - Server port
 - `outputpackets` - If `1` or `True`, all incoming packets will be shown on console
 - `outputrequesttime` - If `1` or `True`, request time will be shown on console
+- `localizeusers` - If `1` or `True`, bancho will find users location through `ip.zxq.co` and show it in user panels
 - `timeouttime` - Time to pass between packets before users can be marked as offline
 - `timeoutlooptime` - Time between users timeout checks
 
@@ -52,6 +53,8 @@ server = tornado
 host = 0.0.0.0
 port = 5001
 outputpackets = 0
+outputrequesttime = 0
+localizeusers = 0
 timeouttime = 100
 timeoutlooptime = 100
 
