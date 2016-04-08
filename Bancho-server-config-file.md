@@ -1,6 +1,6 @@
-## Python server config file
+## Bancho server config file
 
-pep.py needs a config file (config.ini) inside its folder. If you don't have a config file, you can simply run the server and a default config.ini will be generated. Here you can find all the options that are inside the config file and their explaination.
+pep.py (ripple's bancho server) needs a config file (`path/to/ripple/c.ppy.sh/config.ini`) inside its folder. If you don't have a config file, you can simply run the server and a default config.ini will be generated. Here you can find all the options that are inside the config file and their explaination.
 
 ### [db] section
 This section contains MySQL parameters.  
