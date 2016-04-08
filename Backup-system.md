@@ -1,4 +1,4 @@
-## Ripple backup system
+## Backup system
 Ripple has a built-in backup system. You can use it to backup your database and replays and save them locally or upload them to an AWS S3 server or Backblaze account. Everything used by the backup system is inside the folder `backup-system`.
 
 ***
