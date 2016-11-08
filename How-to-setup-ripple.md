@@ -15,7 +15,7 @@ This is a basic guide on how to set up your own ripple instance.
 ***
 
 ### nginx configuration
-Use this configuration as a **sample**, DO NOT COPY AND PASTE!
+Use this configuration as a **sample**, DO NOT COPY AND PASTE IT ENTIRELY AND EXPECT IT TO WORK!
 ```
 # Web frontend/PHP backend
 server {
